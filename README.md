@@ -1,8 +1,8 @@
 # BPH_VortexExtension
 
-![BPH_VortexExtension](https://raw.githubusercontent.com/tpnx/BPH_VortexExtension/main/docs/banner.jpg)
+![BPH_VortexExtension](https://raw.githubusercontent.com/tpnx-mods/BPH_VortexExtension/main/docs/banner.jpg)
 
-**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/3371)** · [GitHub releases](https://github.com/tpnx/BPH_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/3371)** · [GitHub releases](https://github.com/tpnx-mods/BPH_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 [Vortex](https://www.nexusmods.com/about/vortex/) support for **Booster Pack Heroes**: Vortex finds the game, installs BepInEx and manages your mods.
 
@@ -10,7 +10,7 @@
 
 - Finds the Steam version of the game automatically (Steam app 4618570).
 - Downloads and installs **BepInEx 6** bleeding edge (build 794, Unity IL2CPP, win-x64) when you start managing the game.
-- Installs mods packed with a `BepInEx\` folder, such as [BPH_AutoAim](https://github.com/tpnx/BPH_AutoAim).
+- Installs mods packed with a `BepInEx\` folder, such as [BPH_AutoAim](https://github.com/tpnx-mods/BPH_AutoAim).
 - Installs plain plugin DLLs into their own folder below `BepInEx\plugins\`.
 - Starts the game from Vortex.
 
@@ -27,7 +27,7 @@ Download it from [Nexus Mods](https://www.nexusmods.com/site/mods/3371) with **M
 
 ### Manual
 
-1. Download `BPH_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/BPH_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex.
+1. Download `BPH_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx-mods/BPH_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex.
 2. Open **Games** and click **Manage** on Booster Pack Heroes, then deploy.
 3. On Linux or Steam Deck, set the Steam launch option `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
 4. Start the game once and wait for the main menu. The first start takes a few minutes and needs an internet connection.
