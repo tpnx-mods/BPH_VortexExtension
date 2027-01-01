@@ -2,7 +2,7 @@
   "id": "Booster Pack Heroes Vortex Extension",
   "name": "Booster Pack Heroes",
   "author": "tpnx",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "game",
   "description": "Vortex support for Booster Pack Heroes (BepInEx 6 IL2CPP). Author: https://www.nexusmods.com/profile/tpnx"
 }
